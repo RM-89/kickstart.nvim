@@ -570,7 +570,6 @@ require('lazy').setup({
   {
     url = "https://codeberg.org/ziglang/zig.vim",
     ft = "zig",
-    opts = {},
   },
 
   require 'plugins.lsp',
