@@ -394,6 +394,7 @@ require('lazy').setup({
         'astro',
         'bash',
         'c',
+        'cpp',
         'diff',
         'html',
         'lua',
@@ -414,6 +415,17 @@ require('lazy').setup({
       },
       indent = { enable = true, disable = { 'ruby' } },
     },
+  },
+
+  {
+    'nvim-treesitter/nvim-treesitter-context',
+    dependencies = { 'nvim-treesitter/nvim-treesitter' },
+    opts = {
+      enable = true,
+      max_lines = 3,
+      trim_scope = "outer",
+      mode = "cursor"
+    }
   },
 
   {
@@ -552,6 +564,12 @@ require('lazy').setup({
 
   {
     'andweeb/presence.nvim',
+    opts = {},
+  },
+
+  {
+    url = "https://codeberg.org/ziglang/zig.vim",
+    ft = "zig",
     opts = {},
   },
 
